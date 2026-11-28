@@ -1,0 +1,12 @@
+[versions]
+kotlin = "2.4.21"
+kotlinCoroutines = "1.11.0"
+
+sobergAocUtilities = "2026.1"
+
+[libraries]
+# Kotlin
+kotlin-coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinCoroutines" }
+
+# Third-party
+soberg-aoc-utilities = { module = "com.github.jsoberg:Kotlin-AoC-Utilities", version.ref = "sobergAocUtilities" }

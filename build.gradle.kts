@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.2.21"
+    kotlin("jvm") version libs.versions.kotlin
 }
 
 sourceSets {
@@ -10,6 +10,11 @@ sourceSets {
 
 tasks {
     wrapper {
-        gradleVersion = "9.2.1"
+        gradleVersion = "9.9.3"
     }
+}
+
+dependencies {
+    implementation(libs.kotlin.coroutines)
+    implementation(libs.soberg.aoc.utilities)
 }
